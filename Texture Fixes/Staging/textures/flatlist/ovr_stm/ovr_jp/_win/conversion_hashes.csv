@@ -1,20 +1,13 @@
 filename,before_hash,ctxr_hash,mipmaps,origin_folder,opacity_stripped,upscaled,upscaler_version,upscaler_type,non_upscaled_version,ctxr3_converted,npot_resized
-00006739,7d4ea1addff78bcabc10019b47b6734422c82e00,3db9770978ca73b42f51e993d8dd9a9e43f075e7,true,Self Remade\Finalized\Dont demaster,true,false,0,none,5,false,false
 0007bc34,389c2c9bf97553fa9fde5fd2eede4bf5146c7156,b756aad0105a69858a7b0845f19ded4aa98219fd,false,Self Remade\Finalized\Not Demaster Fixed\UI\Shared,false,false,0,none,5,true,false
 0009bc34,e87a96663afe3d759911790c2e3ccbc4ff716412,2c55d164d39c00043d6b1f260efe4b6b24603aca,false,Self Remade\Finalized\Self Remastered\UI\Shared,false,false,0,none,5,true,false
 0009bc34_b930b4499997afc4e26e408ea169f9c7,56258e122837bc45fbcb83861916d70d0f711390,e92c74de0ae8d9857e2262727f781788f68db252,false,Self Remade\Finalized\Self Remastered\UI\Shared,false,false,0,none,5,true,false
-00180189,6eefb15897f2fcea461ba2e601c5809f77353d85,b965ee414e614a9fea1d3b69b81739994dfabeda,true,Self Remade\Finalized\Dont demaster,false,false,0,none,5,false,false
-003f0404,6eefb15897f2fcea461ba2e601c5809f77353d85,b965ee414e614a9fea1d3b69b81739994dfabeda,true,Self Remade\Finalized\Dont demaster,false,false,0,none,5,false,false
 0051a133,65770ba82c7e49471ed6ed45e2044955d582db6c,014e54bacf0f7ce718dde16b847cf900c8b7f449,false,Self Remade\Finalized\Self Remastered\UI\Shared\Dont Demaster,false,false,0,none,5,true,false
 0051b133,38e19dce9d756ff8e76ee023f5cbf487101aee41,7bc22717c66897285b9912083dd490a61ce5777d,false,Self Remade\Finalized\Self Remastered\UI\Shared\Dont Demaster,false,false,0,none,5,true,false
-00626739,fb85e1fd752c07d2720dd001856cc429b2a26cc6,512c08c01a2ca108dba693f3a99877b5ac6ea15f,true,Self Remade\Finalized\Dont demaster,true,false,0,none,5,false,false
-007a0189,6eefb15897f2fcea461ba2e601c5809f77353d85,b965ee414e614a9fea1d3b69b81739994dfabeda,true,Self Remade\Finalized\Dont demaster,false,false,0,none,5,false,false
 008ae623,665fb4ba6241e16cd9ea1a480c9668c0fa1b4ff2,96c7e3121825e05c0b4b7504939111cb4d3123a9,false,Self Remade\Finalized\Self Remastered\UI\Shared\Dont Demaster,true,false,0,none,5,true,false
 008ae623_fad237f35f44f84013d072b01d34bfc0,665fb4ba6241e16cd9ea1a480c9668c0fa1b4ff2,96c7e3121825e05c0b4b7504939111cb4d3123a9,false,Self Remade\Finalized\Self Remastered\UI\Shared\Dont Demaster,true,false,0,none,5,true,false
 00b60372,afcb5d40234560e534266d6cc5d2131bb950280f,2e576b445e89201a594cb19c0d2e8d5c5490c959,false,Self Remade\Finalized\Self Remastered\UI\Shared\Dont Demaster,false,false,0,none,5,true,false
 00c1181b,94b0aa52a485f4c27723504970315e5fb7b1b0b5,95ed89300efdabe500be240454eab0b264c47a89,false,Self Remade\Finalized\Not Demaster Fixed\UI\Shared,false,false,0,none,5,true,false
-00e103ff,6eefb15897f2fcea461ba2e601c5809f77353d85,b965ee414e614a9fea1d3b69b81739994dfabeda,true,Self Remade\Finalized\Dont demaster,false,false,0,none,5,false,false
-00edb9fc,e8484ee65c9d593424ce65f4e2eda5a91690f04b,abc86ff1d8b48079856fe21bafbcb81e4b1917e0,true,Self Remade\Finalized\Dont demaster,true,false,0,none,5,false,false
 00fb5e0d_a4c6847d4b922f6cd44f7d23a8727f2c,620171dea044f965ed846d1ff5ee2a8cb3d5b38c,799cf5dea1499c27e234f4be004432dde338169e,false,Self Remade\Finalized\Not Demaster Fixed\UI\Japanese,false,false,0,none,5,true,false
 00fcb7ac,2275ce7b932ed408431933d6fafee568fe376bcb,df63f53e8ce025d0791a8e80c109fd1cdd1737da,false,Self Remade\Finalized\Self Remastered\UI\Shared,true,false,0,none,5,true,false
 00fcbfac,3395e6e92a40cbcd0dd208743066b01090a4d6e6,e08891e0d8e0b66d69b31b78bee7521d9bd9704a,false,Self Remade\Finalized\Self Remastered\UI\Shared,true,false,0,none,5,true,false
@@ -40,7 +33,6 @@ crd_pp05.bmp_68d8cf100718b565e0eecf3ff7585eb5,59ba0a1e38cc06c9b7d345b945e3af08b1
 crd_pp05.bmp_c9e026756e1ac92120d9d6d7dc7f56f1,59ba0a1e38cc06c9b7d345b945e3af08b1a54b9c,316a101f994865234da1c6949879739a58d326c2,true,Self Remade\Finalized\Dont demaster,true,false,0,none,5,false,false
 d_bg.bmp,994461455c9b280ca3b3476bb1dac4dbf5b345c9,fc5b71f0cab913def7eb86de245a5234281dd2b6,false,Self Remade\Finalized\Dont demaster\16-9 Fixes,true,false,0,none,5,true,false
 d_oil_ref_add_alp_ovl_mod1120.bmp,58a943c53095e4663f43c126d4576bb35d4c3773,4b68e0d3ec97c8385fc6c2bf984d651ca12a924f,true,Self Remade\Finalized\Self Remastered,true,false,0,none,5,false,false
-d_oil_sea_alp_ovl_mod0222.bmp,26624337170d0a7d0125c92189960750dc0bd525,4904af62367a9c217ed1e7ea7addab5f7c25dab6,true,Self Remade\Finalized\Dont demaster,true,false,0,none,5,false,false
 door_b00.bmp,09b2b3ffb94e4f09ac301d0eedcbfb32e3bfc042,e1c782ebd6ab3409e1208c828e2f77603592ebc5,true,Self Remade\Finalized,true,false,0,none,5,false,false
 e_bg.bmp,c07bcdbae6209b9898ef1c6a833a13856ac052dd,1483ef0effb6ab375efb420d8367f2f237f757ae,false,Self Remade\Finalized\Dont demaster\16-9 Fixes,true,false,0,none,5,true,false
 ema_tag.bmp,c91580152efb8d9dfd55a59549ce3ef83d91ce0b,8e87a953925e12f4052039cbdf6596b71d45ee0c,true,Self Remade\Finalized\Dont demaster,true,false,0,none,5,false,false
@@ -70,7 +62,6 @@ pkg2_eng_alp_ovl.bmp,0a04ece65f64663e4451d18c298f843cff964c17,f8d5570a81d2ebd837
 police_pos.bmp,92e84f9917d2e720be1eb9e0fe0a0e0bf1d19bef,99076ed84f6bc0bf209af0526365d4e3c2f56eea,true,Self Remade\Finalized\Self Remastered,true,false,0,none,5,false,false
 r_bg.bmp,05c4c324ae905f52f70f762039c3eae6af3ec6a2,d0561dbd1d940151936abc0ed26424af18f2104d,false,Self Remade\Finalized\Dont demaster\16-9 Fixes,true,false,0,none,5,true,false
 s_oil_ref_add_alp_ovl_mod1120.bmp,a0c23fe422f280c7d42040f55b312d0f8a3df851,22af1013a5bc1af59991e5cc236d3e14cbc8d79c,true,Self Remade\Finalized\Self Remastered,true,false,0,none,5,false,false
-s_oil_sea_alp_ovl_mod0022.bmp,28117c71471f323af68bba78057967a93b427b53,adcbb01d3a27d64d9260b3ea6939059a4262635a,true,Self Remade\Finalized\Dont demaster,false,false,0,none,5,false,false
 seculitycard_lv1_alp.bmp,7b5bd977427c3520953b0796b9b1de0e984eae3e,8ffd55f9e5262f934a93afc2bcebbfe5845095f3,true,Self Remade\Finalized\Dont demaster,false,false,0,none,5,false,false
 seculitycard_lv2_alp.bmp,faf5689018816ff4bedaf9a7d22019143272a035,f3d27f162143a35cb6b9b70369ba3e357c681bb1,true,Self Remade\Finalized\Dont demaster,false,false,0,none,5,false,false
 seculitycard_lv3_alp.bmp,cad9b0f7e148d1dc717faa88d7812d054a7ac554,ea808ec1f148cc542b07040a7dfb3671746b66d2,true,Self Remade\Finalized\Dont demaster,false,false,0,none,5,false,false
@@ -129,10 +120,6 @@ w01c_flp00_bld095_ovl.bmp,9bde017ee00514053d2df583c6ce91165f2aedf3,190496f7054a2
 w03a_pp02.bmp,f8e35a2b2f9127bb22d75a39c986baf4c7dd7e4d,6d8bd6174d96ad6d0f0ba8f011d511307148a535,true,Self Remade\Finalized\Dont demaster,true,false,0,none,5,false,false
 w03a_pp02.bmp_09b1a01b9996f568e8ca8e878bee4475,6ae6f3315d55e6b9583d8e1513fe0ad1a7ef7d05,660910dd7e45e050aa434a18a39e01edb5dc0a5c,true,Self Remade\Finalized,true,false,0,none,5,false,false
 w03c_rfc00a_mog.bmp_23f594b4ce6d874272c3a003c35f7740,53b5cfd7e1e6e3cc472c832b534c8f37f6edc0bc,d79e19564e78cd1bfb6f8f79761fed32d15b8af8,true,Self Remade\Finalized\Dont demaster,true,false,0,none,5,false,false
-w10c_oil_sea_128_alp_ovl.bmp,14a1c6927319d1ca35ce0ecb5b9086d36f3a7274,d19b3fc65b6c81c5ef5d8b042baa93873e855f1b,true,Self Remade\Finalized\Dont demaster,false,false,0,none,5,false,false
-w10c_oil_sea_256_alp_ovl.bmp,14a1c6927319d1ca35ce0ecb5b9086d36f3a7274,d19b3fc65b6c81c5ef5d8b042baa93873e855f1b,true,Self Remade\Finalized\Dont demaster,false,false,0,none,5,false,false
-w10c_oil_sea_32_alp_ovl.bmp,14a1c6927319d1ca35ce0ecb5b9086d36f3a7274,d19b3fc65b6c81c5ef5d8b042baa93873e855f1b,true,Self Remade\Finalized\Dont demaster,false,false,0,none,5,false,false
-w10c_oil_sea_64_alp_ovl.bmp,14a1c6927319d1ca35ce0ecb5b9086d36f3a7274,d19b3fc65b6c81c5ef5d8b042baa93873e855f1b,true,Self Remade\Finalized\Dont demaster,false,false,0,none,5,false,false
 w11_drum_f1.bmp,e9c8d43a5ce4bd21188ff2ee783ea3d4f72d03f8,52e3695cc51284f3104153402f310e0579d11fd8,true,Self Remade\Finalized,true,false,0,none,5,false,false
 w11a2_closed_shatter.bmp,e1737d65752e9b9d6bbe49e6bd06049c0e8e3e4d,e0372f72d8d2d1018f79f464bb0eca7c13ecf962,true,Self Remade\Finalized,true,false,0,none,5,false,false
 w16a1_obj04.bmp,4567e91bf0cfa50257fde3b153a4be29731408bb,d8ed4de030ee43bf03998a01f14f66573f0bc8e3,true,Self Remade\Finalized\Dont demaster,true,false,0,none,5,false,false
@@ -147,7 +134,4 @@ w46a_line_05_1_02_alp_add_ovl.bmp,76dccdb595ee3a3cef73d73e44e5d4991466a279,edd77
 w46a_line_05_1_03_alp_add_ovl.bmp,cac644a01d71dbf917cc7b1ece723af224dec57c,0f26ba3c15ad59959596234174f99b49b53be327,true,Self Remade\Finalized\Dont demaster,false,false,0,none,5,false,false
 w46a_line_05_1_04_alp_add_ovl.bmp,5a0ce5fb4b184e8f8b7902123f34617c2aa751df,fd90b8679d477e716fe343667a134c5042425239,true,Self Remade\Finalized\Dont demaster,false,false,0,none,5,false,false
 w46a_line_05_1_alp_add_ovl.bmp,3a95701ce52510318dde0a19217f1b42f3cf0386,6cad7886b8987fb0248224af81260ec857babdc7,true,Self Remade\Finalized\Dont demaster,false,false,0,none,5,false,false
-wave06.bmp,5f4ac7319e30ec5c43838ab7f2bcb86bd3b6fc6c,0860fbabdbc8b5c502a05e6346db802f8368a55b,true,Self Remade\Finalized\Dont demaster,true,false,0,none,5,false,false
-wave06long1.bmp,87ea52d1e10507613fc1701110a629b9c8e347d8,43348630fe8d3dc7f7c4bd7a5e54ea3fa7b00d87,true,Self Remade\Finalized\Dont demaster,true,false,0,none,5,false,false
-wave06long2.bmp,ca8e7e9f4c82bfd59c009b501d51e1ac20de5018,a70536c8af1a9ac5b7468ee805936fbc9c43bcd3,true,Self Remade\Finalized\Dont demaster,true,false,0,none,5,false,false
 zoe_pos_n.bmp,e2e8874f0c3a5a5aee1155aaeb87fc5e438753f5,e97beebde301d189d345faa2c28208cd7ed35b44,true,Self Remade\Finalized\Self Remastered,true,false,0,none,5,false,false
