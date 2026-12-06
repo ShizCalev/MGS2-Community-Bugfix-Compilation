@@ -19,7 +19,7 @@ from PIL import Image
 # ==========================================================
 # CONFIG
 # ==========================================================
-CTXR_CLI_PY = Path(r"C:\Development\Git\Afevis-MGS2-Bugfix-Compilation\Texture Fixes\Chains\ctxr_cli.py")
+CTXR_CLI_PY = Path(r"F:\Mod_Dev\MGS2\Afevis-MGS2-Bugfix-Compilation\Texture Fixes\Chains\ctxr_cli.py")
 CTXR_TEMPLATE = Path(r"C:\Users\cmkoo\OneDrive\Desktop\loading_jp.ctxr")
 
 NON_UPSCALED_PROCESS_VERSION = "5"
@@ -27,12 +27,12 @@ NON_UPSCALED_PROCESS_VERSION = "5"
 DEPLOY_DIRS_TXT = "deploy_directories.txt"
 CONVERSION_CSV = "conversion_hashes.csv"
 
-TEXTURE_FIXES_ROOT = Path(r"C:\Development\Git\Afevis-MGS2-Bugfix-Compilation\Texture Fixes")
+TEXTURE_FIXES_ROOT = Path(r"F:\Mod_Dev\MGS2\Afevis-MGS2-Bugfix-Compilation\Texture Fixes")
 
 # This script will ONLY process images (PNG or TGA) whose stem matches NO-MIP rules
-NO_MIP_REGEX_PATH = Path(r"C:\Development\Git\Afevis-MGS2-Bugfix-Compilation\Texture Fixes\no_mip_regex.txt")
-MANUAL_UI_TEXTURES_PATH = Path(r"C:\Development\Git\Afevis-MGS2-Bugfix-Compilation\Texture Fixes\ps2 textures\manual_ui_textures.txt")
-MANUAL_OPAQUE_TEXTURES_PATH = Path(r"C:\Development\Git\Afevis-MGS2-Bugfix-Compilation\Texture Fixes\ps2 textures\manual_opaque_textures.txt")
+NO_MIP_REGEX_PATH = Path(r"F:\Mod_Dev\MGS2\Afevis-MGS2-Bugfix-Compilation\Texture Fixes\no_mip_regex.txt")
+MANUAL_UI_TEXTURES_PATH = Path(r"F:\Mod_Dev\MGS2\Afevis-MGS2-Bugfix-Compilation\Texture Fixes\ps2 textures\manual_ui_textures.txt")
+MANUAL_OPAQUE_TEXTURES_PATH = Path(r"F:\Mod_Dev\MGS2\Afevis-MGS2-Bugfix-Compilation\Texture Fixes\ps2 textures\manual_opaque_textures.txt")
 
 TMP_DIR_NAME = "_tmp"
 

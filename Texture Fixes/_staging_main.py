@@ -34,39 +34,39 @@ DPF_NOMIPS = Path(r"J:\Mega\Games\MG Master Collection\Self made mods\Tooling\CT
 
 CTXR_TOOL_PY = Path(r"C:\Development\Git\CTXR-Converter\ctxr3.py")
 
-NO_MIP_REGEX_PATH = Path(r"C:\Development\Git\Afevis-MGS2-Bugfix-Compilation\Texture Fixes\no_mip_regex.txt")
-MANUAL_UI_TEXTURES_PATH = Path(r"C:\Development\Git\Afevis-MGS2-Bugfix-Compilation\Texture Fixes\ps2 textures\manual_ui_textures.txt")
-MANUAL_OPAQUE_TEXTURES_PATH = Path(r"C:\Development\Git\Afevis-MGS2-Bugfix-Compilation\Texture Fixes\ps2 textures\manual_opaque_textures.txt")
+NO_MIP_REGEX_PATH = Path(r"F:\Mod_Dev\MGS2\Afevis-MGS2-Bugfix-Compilation\Texture Fixes\no_mip_regex.txt")
+MANUAL_UI_TEXTURES_PATH = Path(r"F:\Mod_Dev\MGS2\Afevis-MGS2-Bugfix-Compilation\Texture Fixes\ps2 textures\manual_ui_textures.txt")
+MANUAL_OPAQUE_TEXTURES_PATH = Path(r"F:\Mod_Dev\MGS2\Afevis-MGS2-Bugfix-Compilation\Texture Fixes\ps2 textures\manual_opaque_textures.txt")
 
-NEVER_UPSCALE_PATH = Path(r"C:\Development\Git\Afevis-MGS2-Bugfix-Compilation\Texture Fixes\never_upscale.txt")
-SHADOW_MAP_STEMS_PATH = Path(r"C:\Development\Git\Afevis-MGS2-Bugfix-Compilation\Texture Fixes\shadow_map_stems.txt")
-FORCE_EXTRA_SMOOTH_PATH = Path(r"C:\Development\Git\Afevis-MGS2-Bugfix-Compilation\Texture Fixes\force_extra_upscale_smoothing.txt")
+NEVER_UPSCALE_PATH = Path(r"F:\Mod_Dev\MGS2\Afevis-MGS2-Bugfix-Compilation\Texture Fixes\never_upscale.txt")
+SHADOW_MAP_STEMS_PATH = Path(r"F:\Mod_Dev\MGS2\Afevis-MGS2-Bugfix-Compilation\Texture Fixes\shadow_map_stems.txt")
+FORCE_EXTRA_SMOOTH_PATH = Path(r"F:\Mod_Dev\MGS2\Afevis-MGS2-Bugfix-Compilation\Texture Fixes\force_extra_upscale_smoothing.txt")
 
-UPSCALE_STAGING_DIR = Path(r"C:\Development\Git\Afevis-MGS2-Bugfix-Compilation\Texture Fixes\_upscaling")
+UPSCALE_STAGING_DIR = Path(r"F:\Mod_Dev\MGS2\Afevis-MGS2-Bugfix-Compilation\Texture Fixes\_upscaling")
 UPSCALE_STAGING_DIR_STRIPPED_OPACITY = Path(
-    r"C:\Development\Git\Afevis-MGS2-Bugfix-Compilation\Texture Fixes\_upscaling_alpha_stripped"
+    r"F:\Mod_Dev\MGS2\Afevis-MGS2-Bugfix-Compilation\Texture Fixes\_upscaling_alpha_stripped"
 )
-UPSCALE_STAGING_DIR_EXTRA = Path(r"C:\Development\Git\Afevis-MGS2-Bugfix-Compilation\Texture Fixes\_upscaling_extra")
+UPSCALE_STAGING_DIR_EXTRA = Path(r"F:\Mod_Dev\MGS2\Afevis-MGS2-Bugfix-Compilation\Texture Fixes\_upscaling_extra")
 UPSCALE_STAGING_DIR_EXTRA_STRIPPED_OPACITY = Path(
-    r"C:\Development\Git\Afevis-MGS2-Bugfix-Compilation\Texture Fixes\_upscaling_extra_alpha_stripped"
+    r"F:\Mod_Dev\MGS2\Afevis-MGS2-Bugfix-Compilation\Texture Fixes\_upscaling_extra_alpha_stripped"
 )
 
 # Root for PS2 textures used as override source in Demastered runs
-PS2_TEXTURES_ROOT = Path(r"C:\Development\Git\Afevis-MGS2-Bugfix-Compilation\Texture Fixes\ps2 textures")
-MC_TRI_DUMPED_METADATA_CSV_PATH = Path(r"C:\Development\Git\MGS2-PS2-Textures\Tri-Dumped\Master Collection\Metadata\mgs2_mc_tri_dumped_metadata.csv")
+PS2_TEXTURES_ROOT = Path(r"F:\Mod_Dev\MGS2\Afevis-MGS2-Bugfix-Compilation\Texture Fixes\ps2 textures")
+MC_TRI_DUMPED_METADATA_CSV_PATH = Path(r"F:\Mod_Dev\MGS2\MGS2-PS2-Textures\Tri-Dumped\Master Collection\Metadata\mgs2_mc_tri_dumped_metadata.csv")
 
 CHAINNER_EXE = Path(r"C:\Users\cmkoo\AppData\Local\chaiNNer\chaiNNer.exe")
-CHAINNER_PROJECT_2X = Path(r"C:\Development\Git\Afevis-MGS2-Bugfix-Compilation\Texture Fixes\2x Upscaling.chn")
-CHAINNER_PROJECT_4X = Path(r"C:\Development\Git\Afevis-MGS2-Bugfix-Compilation\Texture Fixes\4x Upscaling.chn")
+CHAINNER_PROJECT_2X = Path(r"F:\Mod_Dev\MGS2\Afevis-MGS2-Bugfix-Compilation\Texture Fixes\2x Upscaling.chn")
+CHAINNER_PROJECT_4X = Path(r"F:\Mod_Dev\MGS2\Afevis-MGS2-Bugfix-Compilation\Texture Fixes\4x Upscaling.chn")
 
-CHAINNER_PROJECT_2X_STRIPPED_OPACITY = Path(r"C:\Development\Git\Afevis-MGS2-Bugfix-Compilation\Texture Fixes\2x Upscaling - Strip Alpha.chn")
-CHAINNER_PROJECT_4X_STRIPPED_OPACITY = Path(r"C:\Development\Git\Afevis-MGS2-Bugfix-Compilation\Texture Fixes\4x Upscaling - Strip Alpha.chn")
+CHAINNER_PROJECT_2X_STRIPPED_OPACITY = Path(r"F:\Mod_Dev\MGS2\Afevis-MGS2-Bugfix-Compilation\Texture Fixes\2x Upscaling - Strip Alpha.chn")
+CHAINNER_PROJECT_4X_STRIPPED_OPACITY = Path(r"F:\Mod_Dev\MGS2\Afevis-MGS2-Bugfix-Compilation\Texture Fixes\4x Upscaling - Strip Alpha.chn")
 
-CHAINNER_PROJECT_2X_DEMASTERED = Path(r"C:\Development\Git\Afevis-MGS2-Bugfix-Compilation\Texture Fixes\Chains\2x Upscaling_Extra.chn")
-CHAINNER_PROJECT_4X_DEMASTERED = Path(r"C:\Development\Git\Afevis-MGS2-Bugfix-Compilation\Texture Fixes\Chains\4x Upscaling_Extra.chn")
+CHAINNER_PROJECT_2X_DEMASTERED = Path(r"F:\Mod_Dev\MGS2\Afevis-MGS2-Bugfix-Compilation\Texture Fixes\Chains\2x Upscaling_Extra.chn")
+CHAINNER_PROJECT_4X_DEMASTERED = Path(r"F:\Mod_Dev\MGS2\Afevis-MGS2-Bugfix-Compilation\Texture Fixes\Chains\4x Upscaling_Extra.chn")
 
-CHAINNER_PROJECT_2X_STRIPPED_OPACITY_DEMASTERED = Path(r"C:\Development\Git\Afevis-MGS2-Bugfix-Compilation\Texture Fixes\Chains\2x Upscaling - Strip Alpha_Extra.chn")
-CHAINNER_PROJECT_4X_STRIPPED_OPACITY_DEMASTERED = Path(r"C:\Development\Git\Afevis-MGS2-Bugfix-Compilation\Texture Fixes\Chains\4x Upscaling - Strip Alpha_Extra.chn")
+CHAINNER_PROJECT_2X_STRIPPED_OPACITY_DEMASTERED = Path(r"F:\Mod_Dev\MGS2\Afevis-MGS2-Bugfix-Compilation\Texture Fixes\Chains\2x Upscaling - Strip Alpha_Extra.chn")
+CHAINNER_PROJECT_4X_STRIPPED_OPACITY_DEMASTERED = Path(r"F:\Mod_Dev\MGS2\Afevis-MGS2-Bugfix-Compilation\Texture Fixes\Chains\4x Upscaling - Strip Alpha_Extra.chn")
 
 # 0 = v1 release
 # 1 = corrected opaque texture alpha stripping for upscaling
@@ -108,7 +108,7 @@ PRINT_LOCK = Lock()
 # ==========================================================
 # CTXR3 LAUNCH CONFIG
 # ==========================================================
-LAUNCH_CTXR3_PY = Path(r"C:\Development\Git\Afevis-MGS2-Bugfix-Compilation\Texture Fixes\_launch_ctxr3.py")
+LAUNCH_CTXR3_PY = Path(r"F:\Mod_Dev\MGS2\Afevis-MGS2-Bugfix-Compilation\Texture Fixes\_launch_ctxr3.py")
 
 
 def _clear_progress_line() -> None:

@@ -12,16 +12,16 @@ from PIL import Image
 # ==========================================================
 # CONFIG
 # ==========================================================
-ROOT_DIR = Path(r"C:\Development\Git\Afevis-MGS2-Bugfix-Compilation\Texture Fixes\ps2 textures")
+ROOT_DIR = Path(r"F:\Mod_Dev\MGS2\Afevis-MGS2-Bugfix-Compilation\Texture Fixes\ps2 textures")
 OUTPUT_LOG = Path(__file__).resolve().with_name("single_color_rgb_stems_report.txt")
 
 SHADOW_MAP_STEMS_PATH = Path(__file__).resolve().with_name("shadow_map_stems.txt")
 MANUAL_UI_STEMS_PATH = Path(
-    r"C:\Development\Git\Afevis-MGS2-Bugfix-Compilation\Texture Fixes\ps2 textures\manual_ui_textures.txt"
+    r"F:\Mod_Dev\MGS2\Afevis-MGS2-Bugfix-Compilation\Texture Fixes\ps2 textures\manual_ui_textures.txt"
 )
 
 NEVER_UPSCALE_STEMS_PATH = Path(
-    r"C:\Development\Git\Afevis-MGS2-Bugfix-Compilation\Texture Fixes\never_upscale.txt"
+    r"F:\Mod_Dev\MGS2\Afevis-MGS2-Bugfix-Compilation\Texture Fixes\never_upscale.txt"
 )
 
 IGNORE_NEVER_UPSCALE = True

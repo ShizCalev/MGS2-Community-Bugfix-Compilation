@@ -6,9 +6,9 @@ from pathlib import Path
 
 
 SCRIPTS = [
-    Path(r"C:\Development\Git\Afevis-MGS2-Bugfix-Compilation\Build_Dist_Folders.py"),
-    Path(r"C:\Development\Git\MGS2-Demastered-Substance-Edition\Build_Dist_Folders.py"),
-    Path(r"C:\Development\Git\MGS2-Upscaled-UI-Textures\Build_Dist_Folders.py"),
+    Path(r"F:\Mod_Dev\MGS2\Afevis-MGS2-Bugfix-Compilation\Build_Dist_Folders.py"),
+    Path(r"F:\Mod_Dev\MGS2\MGS2-Demastered-Substance-Edition\Build_Dist_Folders.py"),
+    Path(r"F:\Mod_Dev\MGS2\MGS2-Upscaled-UI-Textures\Build_Dist_Folders.py"),
 ]
 
 

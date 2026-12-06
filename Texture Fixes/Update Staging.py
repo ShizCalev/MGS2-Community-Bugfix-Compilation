@@ -24,7 +24,7 @@ STAGING_MAIN_PATH = SCRIPT_DIR / STAGING_MAIN_NAME
 
 # Script to run AFTER all staging tiers finish
 SET_CTXR_DATES_NAME = "Update All Local Vortex Folders.py"
-SET_CTXR_DATES_PATH = Path(r"C:\Development\Git\Afevis-MGS2-Bugfix-Compilation\Update All Local Vortex Folders.py")
+SET_CTXR_DATES_PATH = Path(r"F:\Mod_Dev\MGS2\Afevis-MGS2-Bugfix-Compilation\Update All Local Vortex Folders.py")
 
 # How many jobs to run in parallel within each staging tier
 THREADS_PER_TIER = 4
@@ -44,10 +44,10 @@ FIND_UNCONVERTED_SCRIPT = SCRIPT_DIR / "mc textures" / "find unconverted.py"
 # PRE-FLIGHT VALIDATION (manual_ui_textures vs no_mip_regex)
 # ==========================================================
 MANUAL_UI_TEXTURES_TXT = Path(
-    r"C:\Development\Git\Afevis-MGS2-Bugfix-Compilation\Texture Fixes\ps2 textures\manual_ui_textures.txt"
+    r"F:\Mod_Dev\MGS2\Afevis-MGS2-Bugfix-Compilation\Texture Fixes\ps2 textures\manual_ui_textures.txt"
 )
 NO_MIP_REGEX_TXT = Path(
-    r"C:\Development\Git\Afevis-MGS2-Bugfix-Compilation\Texture Fixes\no_mip_regex.txt"
+    r"F:\Mod_Dev\MGS2\Afevis-MGS2-Bugfix-Compilation\Texture Fixes\no_mip_regex.txt"
 )
 
 # ==========================================================
@@ -64,9 +64,9 @@ CTXR3_WAIT_POLL_SECONDS = 1.0
 # ==========================================================
 # HARDCODED STAGING ROOTS
 # ==========================================================
-BUGFIX_ROOT = Path(r"C:\Development\Git\Afevis-MGS2-Bugfix-Compilation\Texture Fixes")
-DEMASTER_ROOT = Path(r"C:\Development\Git\MGS2-Demastered-Substance-Edition\Textures")
-UPSCALED_UI_ROOT = Path(r"C:\Development\Git\MGS2-Upscaled-UI-Textures\Textures")
+BUGFIX_ROOT = Path(r"F:\Mod_Dev\MGS2\Afevis-MGS2-Bugfix-Compilation\Texture Fixes")
+DEMASTER_ROOT = Path(r"F:\Mod_Dev\MGS2\MGS2-Demastered-Substance-Edition\Textures")
+UPSCALED_UI_ROOT = Path(r"F:\Mod_Dev\MGS2\MGS2-Upscaled-UI-Textures\Textures")
 
 STAGING_ROOTS: list[Path] = [
     # Bugfix Compilation
@@ -94,11 +94,11 @@ SELF_REMADE_HASH_THREADS = max(1, os.cpu_count() or 1)
 # ==========================================================
 # BUILD_DIST_FOLDERS.py FILE SYNC
 # ==========================================================
-BUILD_DIST_SOURCE = Path(r"C:\Development\Git\Afevis-MGS2-Bugfix-Compilation\Build_Dist_Folders.py")
+BUILD_DIST_SOURCE = Path(r"F:\Mod_Dev\MGS2\Afevis-MGS2-Bugfix-Compilation\Build_Dist_Folders.py")
 
 BUILD_DIST_COPIES: list[Path] = [
-    Path(r"C:\Development\Git\MGS2-Demastered-Substance-Edition\Build_Dist_Folders.py"),
-    Path(r"C:\Development\Git\MGS2-Upscaled-UI-Textures\Build_Dist_Folders.py"),
+    Path(r"F:\Mod_Dev\MGS2\MGS2-Demastered-Substance-Edition\Build_Dist_Folders.py"),
+    Path(r"F:\Mod_Dev\MGS2\MGS2-Upscaled-UI-Textures\Build_Dist_Folders.py"),
     # Add more targets here
 ]
 
@@ -911,7 +911,7 @@ def _transform_4x_folders_txt_for_2x(data_4x: bytes, source_path: Path) -> bytes
         raise
 
     target_prefix = (
-        r"C:\Development\Git\Afevis-MGS2-Bugfix-Compilation\Texture Fixes\Self Remade\Finalized\DXT5"
+        r"F:\Mod_Dev\MGS2\Afevis-MGS2-Bugfix-Compilation\Texture Fixes\Self Remade\Finalized\DXT5"
     )
     target_prefix_lower = target_prefix.lower()
 

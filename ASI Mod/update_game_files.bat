@@ -7,7 +7,7 @@ if defined CI (
 )
 
 set "DEST=G:\Steam\steamapps\common\MGS2\plugins\MGS2-Community-Bugfix-Compilation.asi"
-set "SRC=C:\Development\Git\Afevis-MGS2-Bugfix-Compilation\ASI Mod\x64\Release\MGS2-Community-Bugfix-Compilation.asi"
+set "SRC=F:\Mod_Dev\MGS2\Afevis-MGS2-Bugfix-Compilation\ASI Mod\x64\Release\MGS2-Community-Bugfix-Compilation.asi"
 
 if exist "%DEST%" (
     echo Found existing ASI, updating...

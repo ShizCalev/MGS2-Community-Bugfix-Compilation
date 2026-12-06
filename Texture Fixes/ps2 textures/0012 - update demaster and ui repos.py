@@ -8,8 +8,8 @@ from threading import Lock
 # CONFIGURATION
 # ==========================================================
 TARGET_REPOS = [
-    r"C:\Development\Git\MGS2-Demastered-Substance-Edition",
-    r"C:\Development\Git\MGS2-Upscaled-UI-Textures",
+    r"F:\Mod_Dev\MGS2\MGS2-Demastered-Substance-Edition",
+    r"F:\Mod_Dev\MGS2\MGS2-Upscaled-UI-Textures",
 ]
 
 MAX_WORKERS = max(1, min(len(TARGET_REPOS), os.cpu_count() or 2))

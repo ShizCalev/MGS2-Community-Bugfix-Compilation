@@ -14,47 +14,47 @@ from PIL import Image
 from tqdm import tqdm
 
 NEXT_SCRIPT_2 = Path(
-    r"C:\Development\Git\Afevis-MGS2-Bugfix-Compilation\Texture Fixes\ps2 textures\0009 - find incorrect ps2 to mc alpha levels.py"
+    r"F:\Mod_Dev\MGS2\Afevis-MGS2-Bugfix-Compilation\Texture Fixes\ps2 textures\0009 - find incorrect ps2 to mc alpha levels.py"
 )
 
 MC_DIMENSIONS_CSV = Path(
-    r"C:\Development\Git\MGS2-PS2-Textures\Tri-Dumped\Master Collection\Metadata\mgs2_mc_dimensions_including_override_folders.csv"
+    r"F:\Mod_Dev\MGS2\MGS2-PS2-Textures\Tri-Dumped\Master Collection\Metadata\mgs2_mc_dimensions_including_override_folders.csv"
 )
 MC_TEXTURES_DIR = Path(r"G:\Steam\steamapps\common\MGS2\textures\flatlist")
 BASE_TEXTURES_DIR = Path(r"D:\MG Textures\MGS2\Base Textures\textures\flatlist")
 BASE_TEXTURES_WIN_DIR = Path(r"D:\MG Textures\MGS2\Base Textures\textures\flatlist\_win")
 
 PS2_OPAQUE_DIR = Path(
-    r"C:\Development\Git\Afevis-MGS2-Bugfix-Compilation\Texture Fixes\ps2 textures\OPAQUE"
+    r"F:\Mod_Dev\MGS2\Afevis-MGS2-Bugfix-Compilation\Texture Fixes\ps2 textures\OPAQUE"
 )
 PS2_HAS_ALPHA_DIR = Path(
-    r"C:\Development\Git\Afevis-MGS2-Bugfix-Compilation\Texture Fixes\ps2 textures\HAS ALPHA"
+    r"F:\Mod_Dev\MGS2\Afevis-MGS2-Bugfix-Compilation\Texture Fixes\ps2 textures\HAS ALPHA"
 )
 MANUAL_OPAQUE_TEXTURES_TXT = Path(
-    r"C:\Development\Git\Afevis-MGS2-Bugfix-Compilation\Texture Fixes\ps2 textures\manual_opaque_textures.txt"
+    r"F:\Mod_Dev\MGS2\Afevis-MGS2-Bugfix-Compilation\Texture Fixes\ps2 textures\manual_opaque_textures.txt"
 )
 
 MC_OPAQUE_DIR = Path(
-    r"C:\Development\Git\Afevis-MGS2-Bugfix-Compilation\Texture Fixes\mc textures\OPAQUE"
+    r"F:\Mod_Dev\MGS2\Afevis-MGS2-Bugfix-Compilation\Texture Fixes\mc textures\OPAQUE"
 )
 MC_HAS_ALPHA_DIR = Path(
-    r"C:\Development\Git\Afevis-MGS2-Bugfix-Compilation\Texture Fixes\mc textures\HAS ALPHA"
+    r"F:\Mod_Dev\MGS2\Afevis-MGS2-Bugfix-Compilation\Texture Fixes\mc textures\HAS ALPHA"
 )
 MC_NOT_DUMPED_DIR = Path(
-    r"C:\Development\Git\Afevis-MGS2-Bugfix-Compilation\Texture Fixes\mc textures\not dumped"
+    r"F:\Mod_Dev\MGS2\Afevis-MGS2-Bugfix-Compilation\Texture Fixes\mc textures\not dumped"
 )
 
 NO_MIP_REGEX_FILE = Path(
-    r"C:\Development\Git\Afevis-MGS2-Bugfix-Compilation\Texture Fixes\no_mip_regex.txt"
+    r"F:\Mod_Dev\MGS2\Afevis-MGS2-Bugfix-Compilation\Texture Fixes\no_mip_regex.txt"
 )
 DXT5_STEMS_FILE = Path(
-    r"C:\Development\Git\MGS2-PS2-Textures\Tri-Dumped\Master Collection\Metadata\mgs2_mc_dxt5_stems.txt"
+    r"F:\Mod_Dev\MGS2\MGS2-PS2-Textures\Tri-Dumped\Master Collection\Metadata\mgs2_mc_dxt5_stems.txt"
 )
 MANUAL_UI_FILE = Path(
-    r"C:\Development\Git\Afevis-MGS2-Bugfix-Compilation\Texture Fixes\ps2 textures\manual_ui_textures.txt"
+    r"F:\Mod_Dev\MGS2\Afevis-MGS2-Bugfix-Compilation\Texture Fixes\ps2 textures\manual_ui_textures.txt"
 )
 MANUAL_BP_REMADE_FILE = Path(
-    r"C:\Development\Git\MGS2-PS2-Textures\Tri-Dumped\Master Collection\Metadata\mgs2_mc_manually_identified_bp_remade.txt"
+    r"F:\Mod_Dev\MGS2\MGS2-PS2-Textures\Tri-Dumped\Master Collection\Metadata\mgs2_mc_manually_identified_bp_remade.txt"
 )
 
 CSV_TEXTURE_NAME_COLUMN = "texture_name"
