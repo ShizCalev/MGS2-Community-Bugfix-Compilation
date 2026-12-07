@@ -14,8 +14,6 @@ TARGET_REPOS = [
 
 MAX_WORKERS = max(1, min(len(TARGET_REPOS), os.cpu_count() or 2))
 
-BRANCHES = ["main", "master"]
-
 print_lock = Lock()
 
 
@@ -125,25 +123,26 @@ def pull_current_branch(repo_path):
     return branch
 
 
+def remote_default_branch(repo_path):
+    output = git_output(["git", "ls-remote", "--symref", "origin", "HEAD"], cwd=repo_path)
+    for line in output.splitlines():
+        if line.startswith("ref: refs/heads/") and line.endswith("HEAD"):
+            return line[len("ref: refs/heads/"):].split()[0]
+    return None
+
+
 def checkout_default_branch(repo_path):
     run(["git", "fetch", "origin"], cwd=repo_path)
 
-    for branch in BRANCHES:
-        result = subprocess.run(
-            ["git", "rev-parse", "--verify", "--quiet", branch],
-            cwd=repo_path,
-            stdout=subprocess.DEVNULL,
-            stderr=subprocess.DEVNULL,
-            check=False,
-        )
-        if result.returncode == 0:
-            log(f"[+] Checking out branch '{branch}' in: {repo_path}")
-            run(["git", "checkout", branch], cwd=repo_path)
-            run(["git", "pull", "--ff-only", "origin", branch], cwd=repo_path)
-            return branch
+    branch = remote_default_branch(repo_path)
+    if not branch:
+        log(f"[!] Could not determine origin's default branch, falling back to current branch: {repo_path}")
+        return pull_current_branch(repo_path)
 
-    log(f"[!] No main/master branch found, falling back to current branch: {repo_path}")
-    return pull_current_branch(repo_path)
+    log(f"[+] Checking out origin's default branch '{branch}' in: {repo_path}")
+    run(["git", "checkout", branch], cwd=repo_path)
+    run(["git", "pull", "--ff-only", "origin", branch], cwd=repo_path)
+    return branch
 
 
 def update_submodule(submodule_path):
