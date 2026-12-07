@@ -3,10 +3,10 @@
   "type": "mgs-unified-dif",
   "game": "MGS2",
   "strings": {
-    "version": 3,
+    "version": 1,
     "type": "mgs2-stringdb-dif",
-    "sourceFile": "C:\\Development\\Git\\Afevis-MGS2-Bugfix-Compilation\\Dumped Strings\\StringDB.xml",
-    "generatedAt": "2026-10-19T07:32:49.330173200Z",
+    "sourceFile": "C:\\Development\\Git\\HDFix_Private\\Dumped Strings\\MGS2\\Reextracted-2026-10-18\\StringDB.xml",
+    "generatedAt": "2026-10-27T08:55:48.371863800Z",
     "changes": [
       {
         "crc": "0x881494ce",
@@ -1163,10 +1163,10 @@
     ]
   },
   "overrides": {
-    "version": 3,
+    "version": 1,
     "type": "mgs2-string-overrides-dif",
-    "sourceFile": "C:\\Development\\Git\\Afevis-MGS2-Bugfix-Compilation\\Dumped Strings\\StringRemapDB.xml",
-    "generatedAt": "2026-10-19T07:32:49.997158300Z",
+    "sourceFile": "C:\\Development\\Git\\HDFix_Private\\Dumped Strings\\MGS2\\Reextracted-2026-10-18\\StringRemapDB.xml",
+    "generatedAt": "2026-10-27T08:55:48.376864500Z",
     "changes": [
       {
         "hash": "0xfea1ba42",

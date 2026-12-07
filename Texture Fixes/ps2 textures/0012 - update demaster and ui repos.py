@@ -14,6 +14,8 @@ TARGET_REPOS = [
 
 MAX_WORKERS = max(1, min(len(TARGET_REPOS), os.cpu_count() or 2))
 
+BRANCHES = ["main", "master"]
+
 print_lock = Lock()
 
 
@@ -123,6 +125,27 @@ def pull_current_branch(repo_path):
     return branch
 
 
+def checkout_default_branch(repo_path):
+    run(["git", "fetch", "origin"], cwd=repo_path)
+
+    for branch in BRANCHES:
+        result = subprocess.run(
+            ["git", "rev-parse", "--verify", "--quiet", branch],
+            cwd=repo_path,
+            stdout=subprocess.DEVNULL,
+            stderr=subprocess.DEVNULL,
+            check=False,
+        )
+        if result.returncode == 0:
+            log(f"[+] Checking out branch '{branch}' in: {repo_path}")
+            run(["git", "checkout", branch], cwd=repo_path)
+            run(["git", "pull", "--ff-only", "origin", branch], cwd=repo_path)
+            return branch
+
+    log(f"[!] No main/master branch found, falling back to current branch: {repo_path}")
+    return pull_current_branch(repo_path)
+
+
 def update_submodule(submodule_path):
     if not os.path.isdir(submodule_path):
         raise RuntimeError(f"Submodule directory missing: {submodule_path}")
@@ -133,7 +156,7 @@ def update_submodule(submodule_path):
     if old_commit:
         log(f"[+] Current commit: {old_commit}")
 
-    pull_current_branch(submodule_path)
+    checkout_default_branch(submodule_path)
 
     run(
         ["git", "submodule", "update", "--recursive", "--remote", "--init"],
